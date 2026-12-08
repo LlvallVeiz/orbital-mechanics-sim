@@ -1,0 +1,14 @@
+PASS LEO 400 km period                          got=5553.624271 want=5553.624300 tol=0.01 s
+PASS LEO 400 km circular speed                  got=7.668558 want=7.668558 tol=1e-06 km/s
+PASS LEO 400 km specific energy                 got=-29.403392 want=-29.403392 tol=1e-06 km2/s2
+PASS GEO period at a=42164 km                   got=86163.570551 want=86163.570600 tol=0.01 s
+PASS GEO circular speed                         got=3.074666 want=3.074666 tol=1e-06 km/s
+PASS Hohmann LEO300->GEO dv1                    got=2.425730 want=2.425730 tol=1e-06 km/s
+PASS Hohmann LEO300->GEO dv2                    got=1.466824 want=1.466824 tol=1e-06 km/s
+PASS Hohmann LEO300->GEO total dv               got=3.892554 want=3.892554 tol=1e-06 km/s
+PASS Hohmann LEO300->GEO TOF                    got=18990.131738 want=18990.130000 tol=0.05 s
+PASS Kepler E for M=0.1 e=0.9                   got=0.630844 want=0.630844 tol=1e-09 rad
+PASS elements->state->elements->state |dr|      got=0.000000 want=0.000000 tol=1e-06 km
+PASS RK4 energy drift, 1 period, 5 s steps      got=0.000000 want=0.000000 tol=1e-06 km2/s2
+PASS RK4 angular momentum drift, 1 period       got=0.000000 want=0.000000 tol=0.001 km2/s
+13/13 checks passed

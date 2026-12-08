@@ -1,0 +1,19 @@
+elements:
+  a_km        = 6778.137
+  e           = 0.001000
+  i_deg       = 51.600000
+  raan_deg    = 40.000000
+  argp_deg    = 90.000000
+  nu_deg      = 0.000000
+state:
+  r_km        = (-2703.574024, 3221.994056, 5306.669638)
+  v_km_s      = (-5.880334, -4.934186, 0.000000)
+  |r|_km      = 6771.359
+  |v|_km_s    = 7.676231
+derived:
+  period_s    = 5553.6243
+  period_min  = 92.5604
+  periapsis_km = 6771.359 (alt 393.222 km)
+  apoapsis_km  = 6784.915 (alt 406.778 km)
+  energy_km2_s2 = -29.403392
+  angmom_km2_s  = 51978.5119

@@ -1,0 +1,26 @@
+hohmann:
+  r1_km = 6678.137
+  r2_km = 42164.000
+  transfer_a_km = 24421.0685
+  transfer_e = 0.726542
+  v_circ1_km_s = 7.725760
+  v_trans1_km_s = 10.151490
+  dv1_km_s = 2.425730
+  v_trans2_km_s = 1.607842
+  v_circ2_km_s = 3.074666
+  dv2_km_s = 1.466824
+  dv_total_km_s = 3.892554
+  tof_s = 18990.13
+  tof_h = 5.2750
+bi-elliptic:
+  rb_km = 80000.000
+  a1_km = 43339.0685
+  a2_km = 61082.0000
+  dv1_km_s = 2.770786
+  dv2_km_s = 0.978331
+  dv3_km_s = -0.444067
+  dv_total_km_s = 4.193184
+  tof_h = 33.3373
+radius_ratio = 6.3137
+cheaper = hohmann
+saving_km_s = -0.300630

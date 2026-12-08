@@ -1,0 +1,12 @@
+# Binaries
+/orbital-mechanics-sim
+*.exe
+
+# Go build/test caches are outside the repo; keep coverage output out.
+*.out
+coverage.txt
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
